@@ -1,11 +1,142 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Join The Tech Check by Lumina</title>
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://lumina-advisory.kit.com/thetechcheck">
-<link rel="canonical" href="https://lumina-advisory.kit.com/thetechcheck">
-<script>location.replace('https://lumina-advisory.kit.com/thetechcheck' + location.search);</script>
-</head><body style="font-family:Inter,system-ui,sans-serif;text-align:center;padding:60px 20px;color:#10201A">
-<p>Taking you to the signup page for The Tech Check&hellip;</p>
-<p><a href="https://lumina-advisory.kit.com/thetechcheck" style="color:#527D38;font-weight:600">Continue</a></p>
-</body></html>
+<meta name="description" content="A five-minute monthly check-in on the tech behind your business.">
+<meta name="color-scheme" content="light only">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#527D38; --green-dark:#41662C; --gold:#FDC60A; --gold-ink:#8F6E00;
+    --stone:#E8E5DE; --paper:#F6F4EF; --ink:#10201A; --muted:#4B5A52;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink); background:var(--paper);
+    min-height:100vh; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{background:var(--green);border-bottom:4px solid var(--gold);padding:22px 24px;text-align:center}
+  header img{height:40px;width:auto;display:block;margin:0 auto}
+  main{flex:1;display:flex;justify-content:center;padding:48px 20px 56px}
+  .card{
+    width:100%;max-width:640px;background:#fff;border-radius:18px;
+    border:1px solid var(--stone);box-shadow:0 10px 30px rgba(16,32,26,.08);
+    overflow:hidden;
+  }
+  .top{padding:44px 40px 32px;text-align:center}
+  .badge{
+    width:64px;height:64px;border-radius:50%;margin:0 auto 22px;
+    background:var(--gold);display:grid;place-items:center;
+  }
+  .badge svg{width:30px;height:30px}
+  .eyebrow{
+    font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:13px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 10px;
+  }
+  h1{
+    font-family:Fraunces,Georgia,serif;font-weight:600;font-size:40px;line-height:1.08;
+    letter-spacing:-.01em;margin:0;color:var(--ink);
+  }
+  .rule{width:44px;height:3px;border-radius:3px;background:var(--gold);margin:16px auto 20px}
+  .lede{font-size:17px;line-height:1.6;color:var(--muted);margin:0 auto;max-width:480px}
+  .lede strong{color:var(--ink);font-weight:600}
+  .tip{
+    margin:0 40px;padding:18px 20px;border-radius:12px;background:var(--paper);
+    border-left:4px solid var(--gold);font-size:15px;line-height:1.55;color:var(--ink);
+  }
+  .tip b{font-weight:600}
+  .tip code{font-family:"Space Grotesk",sans-serif;font-size:14.5px;color:var(--green);font-weight:600;word-break:break-all}
+  .next{padding:32px 40px 40px;text-align:center}
+  .next h2{
+    font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;margin:0 0 6px;color:var(--ink);
+  }
+  .next p{margin:0 0 20px;color:var(--muted);font-size:15px;line-height:1.55}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .btn{
+    font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:15px;text-decoration:none;
+    padding:13px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn.primary{background:var(--green);color:#fff}
+  .btn.primary:hover{background:var(--green-dark)}
+  .btn.ghost{border:1.5px solid var(--green);color:var(--green);background:#fff}
+  .btn.ghost:hover{background:var(--paper)}
+  .share{
+    border-top:1px solid var(--stone);padding:20px 40px;text-align:center;
+    font-size:14px;color:var(--muted);background:#FCFBF8;
+  }
+  .share a{color:var(--green);font-weight:600;text-decoration:none}
+  .share a:hover{text-decoration:underline}
+  .copy{
+    margin-left:6px;font:600 13px "Space Grotesk",sans-serif;color:var(--ink);
+    background:var(--gold);border:0;border-radius:999px;padding:5px 12px;cursor:pointer;
+  }
+  footer{text-align:center;padding:0 20px 32px;font-size:13px;color:var(--muted)}
+  footer a{color:var(--muted)}
+  @media (max-width:560px){
+    .top{padding:36px 22px 26px} h1{font-size:32px}
+    .tip{margin:0 22px} .next{padding:28px 22px 32px} .share{padding:18px 22px}
+    .btn{width:100%;justify-content:center}
+  }
+
+  .form{margin:26px auto 0;max-width:460px;text-align:left}
+  .form label{display:block;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:13px;letter-spacing:.04em;color:var(--ink);margin:0 0 6px}
+  .form .opt{font-weight:500;color:var(--muted);letter-spacing:0}
+  .form input{width:100%;font:16px Inter,system-ui,sans-serif;color:var(--ink);padding:13px 14px;border:1.5px solid var(--stone);border-radius:10px;background:#fff;margin:0 0 14px;outline:none;transition:border-color .15s}
+  .form input:focus{border-color:var(--green)}
+  .form button{width:100%;border:0;cursor:pointer;margin-top:4px;justify-content:center;font-size:16px;padding:15px 22px}
+  .form .fine{font-size:13px;color:var(--muted);text-align:center;margin:12px 0 0}
+  .inside{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 40px 0}
+  .inside div{background:var(--paper);border-radius:12px;padding:16px 14px;text-align:center;font-size:14px;line-height:1.45;color:var(--ink)}
+  .inside b{display:block;font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--green);margin-bottom:4px}
+  @media (max-width:560px){.inside{grid-template-columns:1fr;margin:24px 22px 0}}
+</style>
+</head>
+<body>
+<header>
+  <a href="https://theluminaadvisory.com" aria-label="Lumina Advisory home">
+    <img src="/assets/lumina-logo-white.png" alt="Lumina Advisory">
+  </a>
+</header>
+
+<main>
+  <div class="card">
+    <div class="top">
+            <p class="eyebrow">The Tech Check by Lumina</p>
+      <h1>Stay clear on your tech.</h1>
+      <div class="rule"></div>
+      <p class="lede">A five-minute monthly check-in for business owners, operators, finance leaders, and anyone who makes tech decisions. What changed in the tools you use, what it means for your business, and one thing you can fix in a few minutes.</p>
+
+      <form class="form" action="https://app.kit.com/forms/10345353/subscriptions" method="post">
+        <label for="fn">First name <span class="opt">(optional)</span></label>
+        <input id="fn" type="text" name="fields[first_name]" autocomplete="given-name">
+        <label for="em">Email address</label>
+        <input id="em" type="email" name="email_address" required autocomplete="email" placeholder="you@company.com">
+        <button class="btn primary" type="submit">Subscribe to The Tech Check</button>
+        <p class="fine">Free, once a month. Unsubscribe anytime.</p>
+      </form>
+    </div>
+
+    <div class="inside">
+      <div><b>3</b>tech stories, each with a plain-English "so what?"</div>
+      <div><b>1</b>quick win you can do in minutes</div>
+      <div><b>+</b>free webinars and local events worth your time</div>
+    </div>
+    <div style="height:36px"></div>
+  </div>
+</main>
+
+<footer>
+  Clarity. Strategy. Smart tech decisions. &middot; <a href="https://theluminaadvisory.com">theluminaadvisory.com</a>
+</footer>
+
+</body>
+</html>
