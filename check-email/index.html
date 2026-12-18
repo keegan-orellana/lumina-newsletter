@@ -121,7 +121,7 @@
     </div>
 
     <div class="share">
-      Know someone who would like it? Share <a href="https://newsletter.theluminaadvisory.com/join">newsletter.theluminaadvisory.com/join</a>
+      Know someone who would like it? Share <a href="https://newsletter.theluminaadvisory.com">newsletter.theluminaadvisory.com</a>
       <button class="copy" type="button" id="copy">Copy link</button>
     </div>
   </div>
@@ -133,7 +133,7 @@
 
 <script>
   document.getElementById('copy').addEventListener('click', function(){
-    var b = this, url = 'https://newsletter.theluminaadvisory.com/join';
+    var b = this, url = 'https://newsletter.theluminaadvisory.com';
     function done(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy link'; }, 1800); }
     try {
       navigator.clipboard.writeText(url).then(done, function(){ window.prompt('Copy this link:', url); });
